@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://motiesh.github.io/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url>
+<loc>https://motiesh.github.io/</loc>
+</url>
+<url>
+<loc>https://motiesh.github.io/about-me/</loc>
+<lastmod>2026-12-16T09:28:12+03:30</lastmod>
+</url>
+<url>
+<loc>https://motiesh.github.io/contact-us/</loc>
+<lastmod>2026-12-15T12:30:32+03:30</lastmod>
+</url>
+<url>
+<loc>https://motiesh.github.io/home/</loc>
+<lastmod>2026-12-15T12:32:51+03:30</lastmod>
+</url>
+<url>
+<loc>https://motiesh.github.io/home/about-me-2/</loc>
+</url>
+<url>
+<loc>https://motiesh.github.io/podcast/</loc>
+<lastmod>2026-12-15T12:36:19+03:30</lastmod>
+</url>
+<url>
+<loc>https://motiesh.github.io/portfolio/</loc>
+<lastmod>2026-12-15T12:35:03+03:30</lastmod>
+</url>
+<url>
+<loc>https://motiesh.github.io/product-teaser/</loc>
+<lastmod>2026-12-15T12:36:53+03:30</lastmod>
+</url>
+<url>
+<loc>https://motiesh.github.io/talking-head/</loc>
+<lastmod>2026-12-15T12:38:41+03:30</lastmod>
+</url>
+<url>
+<loc>https://motiesh.github.io/voice-over/</loc>
+<lastmod>2026-12-15T12:37:04+03:30</lastmod>
+</url>
+</urlset>

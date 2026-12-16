@@ -1,0 +1,25 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Azad Creates",
+    "description": "",
+    "home_page_url": "https://motiesh.github.io",
+    "feed_url": "https://motiesh.github.io/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Azad"
+    },
+    "items": [
+        {
+            "id": "https://motiesh.github.io/about-me/",
+            "url": "https://motiesh.github.io/about-me/",
+            "title": "About Me",
+            "author": {
+                "name": "Azad"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-16T09:28:12+03:30",
+            "date_modified": "2026-12-16T09:28:12+03:30"
+        }
+    ]
+}

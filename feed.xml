@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Azad Creates</title>
+    <link href="https://motiesh.github.io/feed.xml" rel="self" />
+    <link href="https://motiesh.github.io" />
+    <updated>2026-12-16T09:28:12+03:30</updated>
+    <author>
+        <name>Azad</name>
+    </author>
+    <id>https://motiesh.github.io</id>
+
+    <entry>
+        <title>About Me</title>
+        <author>
+            <name>Azad</name>
+        </author>
+        <link href="https://motiesh.github.io/about-me/"/>
+        <id>https://motiesh.github.io/about-me/</id>
+
+        <updated>2026-12-16T09:28:12+03:30</updated>
+            <summary></summary>
+        <content></content>
+    </entry>
+</feed>
