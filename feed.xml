@@ -3,22 +3,37 @@
     <title>Azad Creates</title>
     <link href="https://motiesh.github.io/feed.xml" rel="self" />
     <link href="https://motiesh.github.io" />
-    <updated>2026-12-16T09:28:12+03:30</updated>
+    <updated>2026-12-16T11:05:02+03:30</updated>
     <author>
         <name>Azad</name>
     </author>
     <id>https://motiesh.github.io</id>
 
     <entry>
-        <title>About Me</title>
+        <title>Huberman Lab - Alan Castel</title>
         <author>
             <name>Azad</name>
         </author>
-        <link href="https://motiesh.github.io/about-me/"/>
-        <id>https://motiesh.github.io/about-me/</id>
+        <link href="https://motiesh.github.io/huberman-lab-alan-castel/"/>
+        <id>https://motiesh.github.io/huberman-lab-alan-castel/</id>
 
-        <updated>2026-12-16T09:28:12+03:30</updated>
+        <updated>2026-12-16T10:55:50+03:30</updated>
             <summary></summary>
-        <content></content>
+        <content type="html">
+            <![CDATA[
+                
+  
+    <div class="post__iframe"><iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/Bz6aOB_Rhvg?si=Gj857ShQMI42UEck&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe></div>
+  
+
+  
+    <div class="post__iframe"><iframe loading="lazy" width="560" height="315" src="https://www.youtube-nocookie.com/embed/2yG4wWeRMBA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div><p><br><br>
+  </p>
+
+  <p>
+    
+  </p>
+            ]]>
+        </content>
     </entry>
 </feed>

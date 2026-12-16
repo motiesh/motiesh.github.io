@@ -10,16 +10,17 @@
     },
     "items": [
         {
-            "id": "https://motiesh.github.io/about-me/",
-            "url": "https://motiesh.github.io/about-me/",
-            "title": "About Me",
+            "id": "https://motiesh.github.io/huberman-lab-alan-castel/",
+            "url": "https://motiesh.github.io/huberman-lab-alan-castel/",
+            "title": "Huberman Lab - Alan Castel",
+            "content_html": "\n  \n    <div class=\"post__iframe\"><iframe loading=\"lazy\" width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/Bz6aOB_Rhvg?si=Gj857ShQMI42UEck&amp;controls=0\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen=\"\"></iframe></div>\n  \n\n  \n    <div class=\"post__iframe\"><iframe loading=\"lazy\" width=\"560\" height=\"315\" src=\"https://www.youtube-nocookie.com/embed/2yG4wWeRMBA\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen=\"\"></iframe></div><p><br><br>\n  </p>\n\n  <p>\n    \n  </p>",
             "author": {
                 "name": "Azad"
             },
             "tags": [
             ],
-            "date_published": "2026-12-16T09:28:12+03:30",
-            "date_modified": "2026-12-16T09:28:12+03:30"
+            "date_published": "2026-12-16T10:55:50+03:30",
+            "date_modified": "2026-12-16T11:05:02+03:30"
         }
     ]
 }
