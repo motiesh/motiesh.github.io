@@ -3,7 +3,7 @@
     <title>Azad Creates</title>
     <link href="https://motiesh.github.io/feed.xml" rel="self" />
     <link href="https://motiesh.github.io" />
-    <updated>2026-12-16T12:37:15+03:30</updated>
+    <updated>2026-12-16T18:24:08+03:30</updated>
     <author>
         <name>Azad</name>
     </author>
@@ -16,13 +16,14 @@
         </author>
         <link href="https://motiesh.github.io/voice-over-viral-motion-graphics/"/>
         <id>https://motiesh.github.io/voice-over-viral-motion-graphics/</id>
+        <media:content url="https://motiesh.github.io/media/posts/20/20261208-Instagram-Fact.mp4_20261216_182228.478.jpg" medium="image" />
 
         <updated>2026-12-16T12:37:15+03:30</updated>
             <summary></summary>
         <content type="html">
             <![CDATA[
-                <figure class="post__video"><video loading="lazy" width="300" height="150" controls="controls">
-<source src="https://youtube.com/shorts/-l3wecbKGa0" data-mce-fragment="1"></video></figure>
+                    <p><img src="https://motiesh.github.io/media/posts/20/20261208-Instagram-Fact.mp4_20261216_182228.478.jpg" class="type:primaryImage" alt="" /></p>
+                <div class="post__iframe"><iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/-l3wecbKGa0?si=BUvqygniOuKfdyLS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></div>
             ]]>
         </content>
     </entry>
@@ -33,13 +34,14 @@
         </author>
         <link href="https://motiesh.github.io/sample-family-expert-guide/"/>
         <id>https://motiesh.github.io/sample-family-expert-guide/</id>
+        <media:content url="https://motiesh.github.io/media/posts/19/site-2.webp" medium="image" />
 
         <updated>2026-12-16T12:31:02+03:30</updated>
             <summary></summary>
         <content type="html">
             <![CDATA[
-                <figure class="post__video"><video loading="lazy" width="300" height="150" controls="controls">
-<source src="https://youtube.com/shorts/v4henb17J6Y" data-mce-fragment="1"></video></figure>
+                    <p><img src="https://motiesh.github.io/media/posts/19/site-2.webp" class="type:primaryImage" alt="" /></p>
+                <div class="post__iframe"><iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/v4henb17J6Y?si=Z_6mOhcswVQvm9cn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></div>
             ]]>
         </content>
     </entry>
@@ -50,16 +52,14 @@
         </author>
         <link href="https://motiesh.github.io/mentorship-talking-head-b-roll/"/>
         <id>https://motiesh.github.io/mentorship-talking-head-b-roll/</id>
+        <media:content url="https://motiesh.github.io/media/posts/18/site-1.webp" medium="image" />
 
         <updated>2026-12-16T12:28:52+03:30</updated>
             <summary></summary>
         <content type="html">
             <![CDATA[
-                <div class="post__iframe">
-<div class="post__iframe">
-<figure class="post__video"><iframe loading="lazy" width="560" height="314" src="https://www.youtube.com/embed/mtdw8fzWg1k" allowfullscreen="allowfullscreen"></iframe></figure>
-</div>
-</div>
+                    <p><img src="https://motiesh.github.io/media/posts/18/site-1.webp" class="type:primaryImage" alt="" /></p>
+                <div class="post__iframe"><iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/mtdw8fzWg1k?si=OvqWgm1kgrt0ouNk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></div>
             ]]>
         </content>
     </entry>
@@ -70,11 +70,13 @@
         </author>
         <link href="https://motiesh.github.io/sample-mentorship-talking-head/"/>
         <id>https://motiesh.github.io/sample-mentorship-talking-head/</id>
+        <media:content url="https://motiesh.github.io/media/posts/17/site-5.webp" medium="image" />
 
         <updated>2026-12-16T12:26:45+03:30</updated>
             <summary></summary>
         <content type="html">
             <![CDATA[
+                    <p><img src="https://motiesh.github.io/media/posts/17/site-5.webp" class="type:primaryImage" alt="" /></p>
                 <div class="post__iframe"><iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/Olh80lXRl9o?si=cjAjrt8tMPvfGGKW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></div>
             ]]>
         </content>
@@ -86,11 +88,13 @@
         </author>
         <link href="https://motiesh.github.io/sample-car-tinted-windows/"/>
         <id>https://motiesh.github.io/sample-car-tinted-windows/</id>
+        <media:content url="https://motiesh.github.io/media/posts/16/site-4.webp" medium="image" />
 
         <updated>2026-12-16T12:24:56+03:30</updated>
             <summary></summary>
         <content type="html">
             <![CDATA[
+                    <p><img src="https://motiesh.github.io/media/posts/16/site-4.webp" class="type:primaryImage" alt="Sample - Car Tinted Windows" /></p>
                 <div class="post__iframe"><iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/C8__N6XsREE?si=XGTFEKANnq0KtvlA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></div>
             ]]>
         </content>
@@ -102,11 +106,13 @@
         </author>
         <link href="https://motiesh.github.io/sample-huberman-lab-cesar-millan/"/>
         <id>https://motiesh.github.io/sample-huberman-lab-cesar-millan/</id>
+        <media:content url="https://motiesh.github.io/media/posts/15/site-3.webp" medium="image" />
 
         <updated>2026-12-16T12:22:46+03:30</updated>
             <summary></summary>
         <content type="html">
             <![CDATA[
+                    <p><img src="https://motiesh.github.io/media/posts/15/site-3.webp" class="type:primaryImage" alt="Sample - Huberman Lab - Cesar Millan" /></p>
                 <div class="post__iframe"><iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/AYc81uRoxhQ?si=ReQnYuYsJ8y_V9ed" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></div>
             ]]>
         </content>
@@ -118,11 +124,13 @@
         </author>
         <link href="https://motiesh.github.io/sample-huberman-lab-alan-castel/"/>
         <id>https://motiesh.github.io/sample-huberman-lab-alan-castel/</id>
+        <media:content url="https://motiesh.github.io/media/posts/14/site-6.webp" medium="image" />
 
         <updated>2026-12-16T12:19:42+03:30</updated>
             <summary></summary>
         <content type="html">
             <![CDATA[
+                    <p><img src="https://motiesh.github.io/media/posts/14/site-6.webp" class="type:primaryImage" alt="retrieval failure" /></p>
                 <div class="post__iframe"><iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/ayUxPxxyHCM?si=kL3pTgyEvboMPkYD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></div>
             ]]>
         </content>
@@ -134,11 +142,13 @@
         </author>
         <link href="https://motiesh.github.io/creative-floating-product-teaser/"/>
         <id>https://motiesh.github.io/creative-floating-product-teaser/</id>
+        <media:content url="https://motiesh.github.io/media/posts/13/site-7.webp" medium="image" />
 
         <updated>2026-12-16T11:38:57+03:30</updated>
             <summary></summary>
         <content type="html">
             <![CDATA[
+                    <p><img src="https://motiesh.github.io/media/posts/13/site-7.webp" class="type:primaryImage" alt="Creative Floating Product Teaser" /></p>
                 <div class="post__iframe"><iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/Bz6aOB_Rhvg?si=3YVaTvCxWpBFIuxF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></div>
             ]]>
         </content>
@@ -150,11 +160,13 @@
         </author>
         <link href="https://motiesh.github.io/drink-teaser-recreated-from-starbucks/"/>
         <id>https://motiesh.github.io/drink-teaser-recreated-from-starbucks/</id>
+        <media:content url="https://motiesh.github.io/media/posts/12/site-8.webp" medium="image" />
 
         <updated>2026-12-16T10:55:50+03:30</updated>
             <summary></summary>
         <content type="html">
             <![CDATA[
+                    <p><img src="https://motiesh.github.io/media/posts/12/site-8.webp" class="type:primaryImage" alt="starbuck recreated" /></p>
                 
   
     <div class="post__iframe"><iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/AGUAwBvw2hU?si=i14ozeoAnZgH3gB6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe></div>
